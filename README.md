@@ -1,5 +1,18 @@
-# ALPHAGA
-Un site web pour vous permettre de personnaliser votre propre photo de profil d’alpaga (ou l’image souhaitée)
-Panneau de personnalisation
-Fonction de randomisation
-Télécharger la fonction d’image générée
+# DevProjects - Alpaca image generator website
+
+This is an open source project from [DevProjects](http://www.codementor.io/projects). Feedback and questions are welcome!
+Find the project requirements here: [Alpaca image generator website](https://www.codementor.io/projects/web/alpaca-image-generator-website-ce2oc0eus8)
+
+## Tech/framework used
+Built with ___
+
+## Screenshots and demo
+Screenshots of your app and/or a link to your live demo
+
+## Installation
+Instructions for other developers on how to install and run your code on their local environment.
+
+## License
+[MIT](https://choosealicense.com/licenses/mit/)
+Most open source projects use the MIT license. Feel free to choose whichever license you prefer.
+
